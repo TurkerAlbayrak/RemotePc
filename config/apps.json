@@ -1,0 +1,48 @@
+{
+  "chrome": {
+    "name": "Google Chrome",
+    "paths": [
+      "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "C:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe"
+    ],
+    "process_name": "chrome.exe"
+  },
+  "discord": {
+    "name": "Discord",
+    "paths": [
+      "C:\\Users\\%USERNAME%\\AppData\\Local\\Discord\\Update.exe --processStart Discord.exe",
+      "C:\\Program Files\\Discord\\Discord.exe"
+    ],
+    "process_name": "Discord.exe"
+  },
+  "spotify": {
+    "name": "Spotify",
+    "paths": [
+      "C:\\Users\\%USERNAME%\\AppData\\Roaming\\Spotify\\Spotify.exe",
+      "C:\\Program Files\\WindowsApps\\SpotifyAB.SpotifyMusic_*\\Spotify.exe"
+    ],
+    "process_name": "Spotify.exe"
+  },
+  "steam": {
+    "name": "Steam",
+    "paths": [
+      "C:\\Program Files (x86)\\Steam\\steam.exe"
+    ],
+    "process_name": "steam.exe"
+  },
+  "vscode": {
+    "name": "Visual Studio Code",
+    "paths": [
+      "C:\\Users\\%USERNAME%\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+      "C:\\Program Files\\Microsoft VS Code\\Code.exe"
+    ],
+    "process_name": "Code.exe"
+  },
+  "notepad": {
+    "name": "Notepad",
+    "paths": [
+      "notepad.exe"
+    ],
+    "process_name": "notepad.exe"
+  }
+}
